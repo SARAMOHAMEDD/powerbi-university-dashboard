@@ -3,3 +3,8 @@ create table teacher(
 fullname nvarchar(50),
 email nvarchar(50)
 )
+
+Create table student (
+	Id int primary key identity(1,1),
+	Name nchar(50),
+) 
