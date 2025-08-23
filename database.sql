@@ -9,6 +9,12 @@ Create table student (
 	Name nchar(50),
 ) 
 
+
+
+
+
+
+	
 create table enrollments(
 id int primary key identity
 deptname varchar(50)
