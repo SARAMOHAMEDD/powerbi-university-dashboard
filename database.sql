@@ -19,3 +19,32 @@ create table enrollments(
 id int primary key identity
 deptname varchar(50)
 )
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+create table departments(
+	id int primary key,
+	deptname varchar(50)
+)
