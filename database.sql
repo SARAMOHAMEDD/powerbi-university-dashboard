@@ -8,3 +8,8 @@ Create table student (
 	Id int primary key identity(1,1),
 	Name nchar(50),
 ) 
+CREATE TABLE book (
+    bookID INT PRIMARY KEY,
+    bookName VARCHAR(100)
+)
+
