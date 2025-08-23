@@ -8,3 +8,8 @@ Create table student (
 	Id int primary key identity(1,1),
 	Name nchar(50),
 ) 
+
+create table enrollments(
+id int primary key identity
+deptname varchar(50)
+)
