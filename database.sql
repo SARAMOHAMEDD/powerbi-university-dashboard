@@ -20,5 +20,12 @@ id int primary key identity
 deptname varchar(50)
 )
 
+
+create table departments(
+	id int primary key,
+	deptname varchar(50)
+)
+
 insert into book (bookID,bookName) values(10,"koko"),
 (20,"lolo"),(30,"moom")
+
